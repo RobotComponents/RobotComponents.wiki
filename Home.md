@@ -29,7 +29,3 @@ RobotComponents uses the ABB PC SDK for real-time connection to ABB Robots, you 
 
 **[Asynchronous Creation Guide](https://github.com/EDEK-UniKassel/RobotComponents/blob/master/ExampleFiles/Asynchronous_Creation_Examples_v0.004.011.zip):** An overview of how to create multiple [Action: Target](https://github.com/EDEK-UniKassel/RobotComponents/wiki/Action:-Target)s, [Action: Movement](https://github.com/EDEK-UniKassel/RobotComponents/wiki/Action:-Movement)s and
 [Action: Speed Data](https://github.com/EDEK-UniKassel/RobotComponents/wiki/Action:-Speed-Data)s in a more convinient way.
-
-
-## Known Issues
-**Displaying Errors:** When using Robot Info Components the robot geometry might not be displayed correctly. To fix this, create a Rectangle around the robot geometry inside of Rhino that. Think of it as a bounding box. Move it then up above the robot geometry. This should fix the problem. You can lock the rectangle to avoid selecting it.
