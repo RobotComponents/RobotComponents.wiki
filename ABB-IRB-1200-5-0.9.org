@@ -19,4 +19,3 @@ Note: The [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Forward-Kinem
 *[[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Category:-Simulation][Simulation]]:* Plug the Robot Info output of this component into the Robot Info input of the [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Inverse-Kinematics][Inverse Kinematics]] or [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Forward-Kinematics][Forward Kinematics]] component.
 
 *[[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Robot Info output of this component into the Robot Info input of the [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component for [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Category:-Code-Generation][Code Generation]].
-
