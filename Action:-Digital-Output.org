@@ -1,0 +1,17 @@
+** Description
+
+[[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:  This component defines an instruction to change the state of a digital output of the robot controller in RAPID main code generation.
+
+** Input Parameter
+
+*Name:* Defines the name of the digital output based on a string value.
+
+*State:* Defines the state of the digital output that should be set based on a boolean value.
+
+** Output Parameter
+
+*Digital Output:* Contains the instruction to change the state of a defined digital output as an Action for RAPID main code generation.
+
+** Usage
+
+*[[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Digital Output output of this component into the Actions input of a [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component to add a single instruction that changes the state of a defined digital output of the robot controller in the RAPID main code.
