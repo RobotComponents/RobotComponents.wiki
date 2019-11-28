@@ -1,6 +1,6 @@
 ** Description
 
-[[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Category:-Definitions][Definitions]]: This component defines a robot tool based on translation and rotation values. It will be automatically registered in the RAPID base code of any [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component.
+[[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Category:-Definitions][Definitions]]: This component defines a robot tool based on translation and rotation values. It will be automatically registered in the RAPID base code of any [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/RAPID-Generator][RAPID Generator]] component.
 
 ** Input Parameter
 
@@ -29,7 +29,7 @@
 
 ** Usage
 
-*[[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Category:-Definitions][Definitions]]:* Plug the Robot Tool output of this component into the Robot Tool input of a [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/ABB_IRB-1200-7-0.7][ABB_IRB-1200-7-0.7]] or any other [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Robot-Info][Robot Info]] component. The robot tool will be mounted to the mounting frame of the robot.
+*[[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Category:-Definitions][Definitions]]:* Plug the Robot Tool output of this component into the Robot Tool input of a [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/ABB_IRB-1200-7-0.7][ABB_IRB-1200-7-0.7]] or any other [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Robot-Info][Robot Info]] component. The robot tool will be mounted to the mounting frame of the robot.
 
-*[[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Robot Tool output of this component into the Robot Tool input of a [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Action:-Set-Robot-Tool][Action: Set Robot Tool]] component to define an instruction for RAPID base code generation that defines the currently used robot tool.
+*[[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Robot Tool output of this component into the Robot Tool input of a [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Set-Robot-Tool][Action: Set Robot Tool]] component to define an instruction for RAPID base code generation that defines the currently used robot tool.
 
