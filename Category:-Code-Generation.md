@@ -32,9 +32,9 @@ All Action components can be plugged into the Code Generator component which gen
 
 **[Action: Timer](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Timer):** Defines an instruction to wait a given amount of time between two other robot instructions in RAPID main code generation.
 
-**[Action: Digital Output](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Wait-for-Digital-Input):** Defines an instruction to change the state of a digital output of the robot controller for RAPID main code generation.
+**[Action: Digital Output](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Digital-Output):** Defines an instruction to change the state of a digital output of the robot controller for RAPID main code generation.
 
-**[Action: Wait for Digital Input](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Digital-Output):** Defines an instruction to wait for the signal of a Digital Input from the robot controller in RAPID main code generation.
+**[Action: Wait for Digital Input](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Wait-for-Digital-Input):** Defines an instruction to wait for the signal of a Digital Input from the robot controller in RAPID main code generation.
 
 **[Action: Auto Axis Configuration](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Auto-Axis-Configuration):** Defines an instruction to set the axis configuration of the robot automatically for RAPID main code generation.
 
