@@ -1,6 +1,6 @@
 ** Description
 
-[[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]: This component defines an instruction to wait a given amount of time between two other robot instructions in RAPID main code generation.
+[[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Category:-Code-Generation][Code Generation]]: This component defines an instruction to wait a given amount of time between two other robot instructions in RAPID main code generation.
 
 ** Input Parameter
 
@@ -12,4 +12,4 @@
 
 ** Usage
 
-*[[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* The Timer output of this component can be plugged into the Actions input of the [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component to add a wait instruction in the RAPID main code that defines an amount of time until the next instruction is executed.
+*[[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Category:-Code-Generation][Code Generation]]:* The Timer output of this component can be plugged into the Actions input of the [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/RAPID-Generator][RAPID Generator]] component to add a wait instruction in the RAPID main code that defines an amount of time until the next instruction is executed.
