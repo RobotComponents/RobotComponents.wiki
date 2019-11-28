@@ -1,0 +1,27 @@
+** Description
+
+[[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Category:-Definitions][Definitions]]: This component defines a robot tool based on attachment and end-effector planes. It will be automatically registered in the RAPID base code of any [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/RAPID-Generator][RAPID Generator]] component.
+
+** Input Parameter
+
+*Name*: Defines the robot tool name base on a Panel or any other string value. This name must be unique and shouldn't start with a number or use special characters.
+
+*Mesh*: Defines the robot tool mesh based on a mesh. 
+
+*Attachment Plane*: Defines the attachment plane for the robot tool based on a plane input.
+
+*Effector Plane*:  Defines the effector plane for the robot tool based on a plane input.
+
+
+** Output Parameter
+
+*Robot Tool*: Contains the robot tool information.
+
+*Robot Tool Code*: Contains the robot tool information as a string for the RAPID base code. More information on that topic can be found here: [[http://www.oamk.fi/~eeroko/Opetus/Tuotantoautomaatio/Robotiikka/Introduction_to_RAPID_3HAC029364-001_rev-_en.pdf][Introduction to RAPID]] or in the [[https://library.e.abb.com/public/688894b98123f87bc1257cc50044e809/Technical%20reference%20manual_RAPID_3HAC16581-1_revJ_en.pdf][Technial Reference Manual]] of ABB Robotics.
+
+** Usage
+
+*[[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Category:-Definitions][Definitions]]:* Plug the Robot Tool output of this component into the Robot Tool input of a [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/ABB_IRB-1200-7-0.7][ABB_IRB-1200-7-0.7]] or any other [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Robot-Info][Robot Info]] component. The robot tool will be mounted to the mounting frame of the robot.
+
+*[[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Robot Tool output of this component into the Robot Tool input of a [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Set-Robot-Tool][Action: Set Robot Tool]] component to define an instruction for RAPID base code generation that defines the currently used robot tool.
+
