@@ -1,0 +1,19 @@
+** Description
+
+[[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Category:-Controller-Utility][Controller Utility]]: This component gets the signal of a defined digital input from an ABB IRC5 robot controller.
+
+** Input Parameter
+
+*Robot Controller:* Defines the ABB IRC5 robot controller that is connected to. A virtual or real ABB IRC5 robot controller can be defined by using the [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Get-Controller][Get Controller]] component.
+
+*DI Name:* Defines the name of the digital input based on a string value. This needs to be the same name that is defined in the ABB IRC5 robot controller for the digital input. 
+
+** Output Parameter
+
+*Signal Value:* Contains information on the signal of the defined digital input.
+
+*State:* Contains the state of the digital output signal as boolean value.
+
+** Usage
+
+*[[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Category:-Controller-Utility][Controller Utility]]:* This component can be used to get the state of a defined digital input from the ABB IRC5 robot controller. 
