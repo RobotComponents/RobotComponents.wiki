@@ -1,6 +1,6 @@
 ** Description
 
-[[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]: Defines a speed data for a [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Action:-Movement][Action: Movement]] instruction.
+[[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Category:-Code-Generation][Code Generation]]: Defines a speed data for a [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Movement][Action: Movement]] instruction.
 
 ** Input Parameter
 
@@ -17,8 +17,8 @@
 
 ** Output Parameter
 
-*Speed Data:* Contains the Speed Data instructions as Action for a [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Action:-Movement][Action: Movement]].
+*Speed Data:* Contains the Speed Data instructions as Action for a [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Movement][Action: Movement]].
 
 ** Usage
 
-*[[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Speed Data output of this component into the Speed Data input of the [[https://github.com/EDEK-UniKassel/RobotComponents/wiki/Action:-Movement][Action: Movement]] component to set the speed behavior of a robot movement instruction in the RAPID Main Code. This will also add a speeddata variable to the RAPID Main Code.
+*[[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Speed Data output of this component into the Speed Data input of the [[https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Movement][Action: Movement]] component to set the speed behavior of a robot movement instruction in the RAPID Main Code. This will also add a speeddata variable to the RAPID Main Code.
