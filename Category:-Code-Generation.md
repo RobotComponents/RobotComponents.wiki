@@ -14,7 +14,7 @@ All Action components can be plugged into the Code Generator component which gen
 [Action: Speed Data](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Speed-Data),
 [Action: Timer](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Timer), 
 [Action: Digital Output](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Digital-Output), 
-[Action: Wait for Digital Input](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Digital-Output),
+[Action: Wait for Digital Input](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Wait-for-Digital-Input),
 [Action: Auto Axis Configuration](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Auto-Axis-Configuration),
 [Action: Code Line](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-CodeLine), 
 [Action: Comment](https://github.com/EDEK-UniKassel/RobotComponentsSource/wiki/Action:-Comment), 
