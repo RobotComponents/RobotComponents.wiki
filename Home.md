@@ -1,4 +1,6 @@
 # Robot Components
+
+**This wiki is not up to date. We are working on new documentation which you can find here: https://edek-unikassel.github.io/RobotComponents-Documentation/**
 Robot Components is a Plugin for intuitive Robot Programming for ABB robots inside of Rhinos Grasshopper.
 
 The Plugin is a development from the Department of Experimental and Digital Design and Construction of the University of Kassel. Supervised by the head of the department Prof. Eversmann. The technical development is executed by student assistant Gabriel Rumpf and research associates Benedikt Wannemacher, Arjen Deetman, Mohamed Dawod, Zuardin Akbar and Andrea Rossi.
