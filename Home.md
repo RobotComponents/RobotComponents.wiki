@@ -1,7 +1,7 @@
 # Robot Components
 
-## **This wiki is not up to date. We are working on new documentation which you can find here: 
-https://edek-unikassel.github.io/RobotComponents-Documentation/**
+## **This wiki is not up to date. We are working on new documentation which you can find here:** 
+## **https://edek-unikassel.github.io/RobotComponents-Documentation/**
 
 Robot Components is a Plugin for intuitive Robot Programming for ABB robots inside of Rhinos Grasshopper.
 
