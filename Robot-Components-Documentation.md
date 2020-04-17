@@ -1,1 +1,1 @@
-## [Robot Components Documentation](https://edek-unikassel.github.io/RobotComponents-Documentation/)
+You can find the Robot Components Documentation website [here](https://edek-unikassel.github.io/RobotComponents-Documentation/). 
